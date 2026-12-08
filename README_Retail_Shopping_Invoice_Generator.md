@@ -26,11 +26,11 @@
 
 | **Sl. No.** | **Student Name** | **University Roll Number** | **Dept.** |
 |---:|---|---|---|
-| 1 | Kushal Sarkar | 120016254019 | EE |
-| 2 | Nayan Ghosh | 120016254020 | EE |
-| 3 | Nilay Dey | 120016254021 | EE |
-| 4 | Pawan Kumar | 120016254022 | EE |
-| 5 | Pritish Ghosh | 120016254023 | EE |
+| 1 | Himanshu Ghosh | 120016254014 | EE |
+| 2 | Indrajit Maji | 120016254015 | EE |
+| 3 | Joydeb Hazra | 120016254016 | EE |
+| 4 | Koushani Bose | 120016254017 | EE |
+| 5 | Kuheli Gayen | 120016254018 | EE |
 
 ## 📌 Project Description
 
