@@ -183,9 +183,7 @@ The following test cases can be used to check the program's main operations. Rec
 | 9 | Check the invoice file after execution | `invoice.txt` is created or overwritten with the invoice details. |
 | 10 | Check the invoice date | The current date is included in the invoice. |
 
-### Testing Notes
-
-The supplied program implements the main invoice-generation workflow. It does not include comprehensive validation for non-numeric input, negative quantities, negative prices, negative discount or GST percentages, or an invalid number of items. These cases should be tested carefully and may require additional validation in a future version.
+ 
 
 ## Limitations
 
