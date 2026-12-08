@@ -52,12 +52,13 @@ This project provides a basic automated solution that accepts shopping details, 
 Retail-Shopping-Invoice-Generator/
 ├── README.md
 ├── main.py
-├── invoice.txt             # generated after the program runs
+├── output/
+│   └── Invoice.txt
+|
 ├── screenshots/
-│   ├── Main Menu.png
-│   ├── Entering Customer Details.png
-│   ├── Entering Item Details.png
+│   ├── Main Menu.png   
 │   └── Generated Invoice.png
+|
 ├── docs/
 │   └── Project_Report.pdf
 └── LICENSE
