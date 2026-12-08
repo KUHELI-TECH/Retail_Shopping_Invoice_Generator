@@ -223,12 +223,6 @@ I would also like to acknowledge the academic guidance and laboratory support pr
 
 The Retail Shopping Invoice Generator demonstrates how Python can be used to automate a basic retail billing process. It combines user input, loops, arithmetic operations, date handling, string operations, and file handling to prepare and save a shopping invoice.
 
-Although this project was assigned as a group project, none of the other group members contributed to its development. The entire programming, implementation, testing, and documentation work was completed independently by **Kushal Sarkar** through personal effort, dedication, and hard work. Therefore, while the assignment was officially a group project, its actual completion was an individual effort.
+ 
 
-<br>
-
-<p align="center">
-  ⭐ <b>Thank You</b> ⭐
-  <br><br>
-  <b>| Department of Electrical Engineering | Dr. B. C. Roy Engineering College, Durgapur | Retail Shopping Invoice Generator | © 2026 |</b>
-</p>
+ 
