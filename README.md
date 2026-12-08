@@ -124,11 +124,11 @@ The supplied source code is written as a straight-line program rather than being
 
 ### 1.  Main Menu and User input data
 
-![Program heading and customer details](screenshots/1.%20Main%20Menu.png)
+![Main Menu](Screenshots/Main%20Menu.png)
 
  ### 2. Generated invoice file
 
-![Generated invoice](screenshots/4.%20Generated%20Invoice.png)
+![Generated Invoice](Screenshots/Generated%20invoice.png)
 
 This screenshot should show the contents of `invoice.txt`, including the customer details, date, purchased items, subtotal, discount, GST, final bill, and thank-you message.
 
