@@ -177,11 +177,11 @@ Although this project was assigned as a group project, the actual development wo
 
 | **S. No.** | **Name** | **Contribution** |
 |:---:|:---|:---|
-| 1 | Kushal Sarkar | Completed the project independently, including program development, billing calculations, discount and GST implementation, invoice generation, file handling, testing, and project documentation. |
-| 2 | Nayan Ghosh | No Contribution |
-| 3 | Nilay Dey | No Contribution |
-| 4 | Pawan Kumar | No Contribution |
-| 5 | Pritish Ghosh | No Contribution |
+| 1 | Kuheli Gayen | Completed the project independently, including program development, billing calculations, discount and GST implementation, invoice generation, file handling, testing, and project documentation. |
+| 2 | Himanshu Ghosh | No Contribution |
+| 3 | Indrajit Maji | No Contribution |
+| 4 | Joydeb Hazra | No Contribution |
+| 5 | Koushani Bose | No Contribution |
 
 The project may have been assigned as a group task, but all the work involved in its completion was carried out independently by Kushal Sarkar through individual effort and hard work.
 
