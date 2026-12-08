@@ -132,19 +132,10 @@ The supplied source code is written as a straight-line program rather than being
 
 This screenshot should show the contents of `invoice.txt`, including the customer details, date, purchased items, subtotal, discount, GST, final bill, and thank-you message.
 
-## Individual Contribution of Team Members
+## Contribution  
 
-Although this project was assigned as a group project, the actual development work was completed independently by **Kushal Sarkar**. The other listed group members did not contribute to the programming, implementation, testing, or documentation of this project.
+Completed the project independently, including program development, billing calculations, discount and GST implementation, invoice generation, file handling, testing, and project documentation. |
 
-| **S. No.** | **Name** | **Contribution** |
-|:---:|:---|:---|
-| 1 | Kuheli Gayen | Completed the project independently, including program development, billing calculations, discount and GST implementation, invoice generation, file handling, testing, and project documentation. |
-| 2 | Himanshu Ghosh | No Contribution |
-| 3 | Indrajit Maji | No Contribution |
-| 4 | Joydeb Hazra | No Contribution |
-| 5 | Koushani Bose | No Contribution |
-
-The project may have been assigned as a group task, but all the work involved in its completion was carried out independently by Kushal Sarkar through individual effort and hard work.
 
 ## Testing and Validation
 
