@@ -51,7 +51,8 @@ This project provides a basic automated solution that accepts shopping details, 
 ```text
 Retail-Shopping-Invoice-Generator/
 ├── README.md
-├── main.py
+├── Src/
+|   └──main.py
 ├── output/
 │   └── Invoice.txt
 |
