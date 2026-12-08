@@ -1,11 +1,6 @@
 # Retail Shopping Invoice Generator Using Python
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/File%20Handling-TXT-green" />
-  <img src="https://img.shields.io/badge/Project-Python%20Mini%20Project-orange" />
-</p>
-
+ 
 <p align="center">
   <b>A Simple Console-Based Retail Shopping Invoice Generation Application</b><br>
   Developed using Python
