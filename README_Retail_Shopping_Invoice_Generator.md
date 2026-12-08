@@ -124,33 +124,17 @@ The supplied source code is written as a straight-line program rather than being
 
 ## Sample Output Screenshots
 
-Add genuine screenshots captured while running the application. The following headings indicate useful screenshots to include.
+ 
 
-### 1. Program heading and customer details
+### 1.  Main Menu and User input data
 
 ![Program heading and customer details](screenshots/1.%20Main%20Menu.png)
 
-This screenshot should show the retail store heading and the prompts for entering the customer's name and the number of purchased items.
-
-### 2. Entering item details
-
-![Entering item details](screenshots/2.%20Entering%20Item%20Details.png)
-
-This screenshot should show the item-entry process, including the item name, quantity, and price for each purchased item.
-
-### 3. Discount, GST, and final bill
-
-![Bill calculation](screenshots/3.%20Bill%20Calculation.png)
-
-This screenshot should show the discount percentage and GST percentage entered by the user, followed by the invoice-generation confirmation and final bill amount.
-
-### 4. Generated invoice file
+ ### 2. Generated invoice file
 
 ![Generated invoice](screenshots/4.%20Generated%20Invoice.png)
 
 This screenshot should show the contents of `invoice.txt`, including the customer details, date, purchased items, subtotal, discount, GST, final bill, and thank-you message.
-
-*Replace these image paths with the actual screenshot filenames and include the screenshots in the `screenshots/` folder. The image placeholders will not display until the files are added.*
 
 ## Individual Contribution of Team Members
 
