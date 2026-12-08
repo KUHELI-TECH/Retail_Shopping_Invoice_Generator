@@ -17,14 +17,10 @@
 | **Lab Instructor** | Kingsuk Majumdar, Ph.D. (Engg.) |
 | **STA** | Mr. Rathin Roy |
 
-## Team Members
+## Author
 
-| **Sl. No.** | **Student Name** | **University Roll Number** | **Dept.** |
-|---:|---|---|---|
-| 1 | Himanshu Ghosh | 120016254014 | EE |
-| 2 | Indrajit Maji | 120016254015 | EE |
-| 3 | Joydeb Hazra | 120016254016 | EE |
-| 4 | Koushani Bose | 120016254017 | EE |
+| **Student Name** | **University Roll Number** | **Dept.** |
+|---|---|---|
 | 5 | Kuheli Gayen | 120016254018 | EE |
 
 ## 📌 Project Description
