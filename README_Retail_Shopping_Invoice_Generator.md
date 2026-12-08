@@ -41,34 +41,15 @@ This project provides a basic automated solution that accepts shopping details, 
 
 ## ⚙️ Algorithm
 
-**STEP-1:** Import the `date` class from Python's `datetime` module.
+**STEP-1:** Import the date class from the datetime module and display the retail store heading.
 
-**STEP-2:** Display the retail store heading.
+**STEP-2:** Accept the customer's name and number of items, initialise the total amount, and create the invoice with customer details and the current date.
 
-**STEP-3:** Accept the customer's name and the total number of items purchased.
+**STEP-3:** Use a for loop to accept each item's name, quantity, and price, calculate its amount, update the total, and add the item details to the invoice.
 
-**STEP-4:** Initialise the total amount to zero and create an invoice string.
+**STEP-4:** Accept the discount and GST percentages, calculate the discount amount, discounted subtotal, GST amount, and final bill.
 
-**STEP-5:** Add the customer's name and the current date to the invoice.
-
-**STEP-6:** Use a `for` loop to accept the name, quantity, and price of each item.
-
-**STEP-7:** Calculate each item's amount by multiplying its quantity by its price, and add the amount to the running total.
-
-**STEP-8:** Add each item's details and calculated amount to the invoice.
-
-**STEP-9:** Accept the discount percentage and GST percentage from the user.
-
-**STEP-10:** Calculate the discount amount and subtract it from the total to obtain the discounted subtotal.
-
-**STEP-11:** Calculate GST on the discounted subtotal and add it to determine the final bill.
-
-**STEP-12:** Add the subtotal, discount, GST, final bill, and thank-you message to the invoice.
-
-**STEP-13:** Open `invoice.txt` in write mode and save the complete invoice.
-
-**STEP-14:** Display the invoice-generation success message and the final bill amount.
-
+**STEP-5:** Add the billing summary and thank-you message to the invoice, save it in invoice.txt, and display the success message along with the final bill amount.
 ## 📂 Project Directory Structure
 
 ```text
