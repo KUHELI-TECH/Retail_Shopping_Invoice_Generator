@@ -1,0 +1,15 @@
+===== SHOPPING INVOICE =====
+Customer: Kuheli Gayen
+Date: 2026-12-08
+Rice  2  60.0  120.0
+Milk  3  30.0  90.0
+Sugar  2  45.0  90.0
+Bread  2  40.0  80.0
+Cooking Oil  1  150.0  150.0
+
+Subtotal: Rs. 530.0
+Discount: Rs. 53.0
+GST: Rs. 23.85
+Final Bill: Rs. 500.85
+
+THANK YOU! VISIT AGAIN
