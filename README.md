@@ -21,7 +21,7 @@
 
 | **Student Name** | **University Roll Number** | **Dept.** |
 |---|---|---|
-| 5 | Kuheli Gayen | 120016254018 | EE |
+| Kuheli Gayen | 120016254018 | EE |
 
 ## 📌 Project Description
 
