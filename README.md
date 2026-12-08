@@ -186,8 +186,7 @@ The following test cases can be used to check the program's main operations. Rec
 
 I would like to express my sincere gratitude to our Lab Instructor, **Kingsuk Majumdar, Ph.D. (Engg.)**, and STA, **Mr. Rathin Roy**, along with the Department of Electrical Engineering, **Dr. B. C. Roy Engineering College, Durgapur**, for providing the opportunity to complete this Python Mini Project.
 
-I would also like to acknowledge the academic guidance and laboratory support provided during the project. Although the project was assigned as a group activity, the complete implementation and documentation were carried out independently by me.
-
+ 
 ## Conclusion
 
 The Retail Shopping Invoice Generator demonstrates how Python can be used to automate a basic retail billing process. It combines user input, loops, arithmetic operations, date handling, string operations, and file handling to prepare and save a shopping invoice.
